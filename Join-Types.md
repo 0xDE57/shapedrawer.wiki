@@ -5,21 +5,21 @@ Shape Drawer gives two options for this - "pointy" and "smooth" - as well no joi
 The join type is specified using the enum JointType.
 
 ### No Join
-![No Join](/images/no_join.png "No Join")
+[[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/no_join.png]]
 
 This does not attempt any kind of joining, and uses `line()` to draw. You can see that for transparent lines, the lines draw over each other.
 
 This is the fastest way to connect lines, and is the default behaviour for thin lines when no join type is specified.
 
 ### Pointy Join
-![Pointy Join](/images/pointy_join.png "Pointy Join")
+[[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/pointy_join.png]]
 
 This corresponds to a standard mitre joint, and is drawn by stretching the corners of the line endpoints so that they sit flush. It requires extra calculations to find the points.
 
 This is the default join type for polygons.
 
 ### Smooth Join
-![Smooth Join](/images/smooth_join.png "Smooth Join")
+[[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/smooth_join.png]]
 
 This type of join prevents the lines from drawing over each other, and then additionally fills in the gap in the elbow with a small triangle. This requires extra calculations to be done to find the line meeting points and an extra quad to be drawn per joint for the gap filling.
 
