@@ -1,3 +1,11 @@
 Welcome to the Shape Drawer wiki!
 
-Check the sidebar for topics.
+
+# Contents
+**[Using Shape Drawer](Using-Shape-Drawer)**
+
+**[Shapes](Shapes)**
+
+**[Join Types](Join-Types)**
+
+**[Pixel Snapping](Pixel-Snapping)**
