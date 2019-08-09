@@ -26,6 +26,6 @@ This type of join prevents the lines from drawing over each other, and then addi
 This is the default join type for ellipses and paths.
 
 ## Caveats
-Be aware that the joining may produce some strange results when the angle between the lines is close to 0. For example, the distance of the outer point on a "pointy" gets arbitrarily long as the angle between the lines approaches 0.
+Be aware that the joining may produce some strange results when the angle between the lines is close to 0. For example, the distance of the outer point on a "pointy" join from the actual point on the path gets arbitrarily large as the angle between the lines approaches 0.
 
 Each of the join types also require extra calculations, so if performance is a priority or you are drawing thousands of points, it may be best to use no join.
