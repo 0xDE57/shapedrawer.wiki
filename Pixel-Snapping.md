@@ -1,6 +1,6 @@
 Sometimes when drawing lines, especially when individual pixels are noticeable such as when drawing to a lower resolution frame buffer that will be upscaled later, it's important that the centres of the pixels you want drawn are contained in the line quad since only those pixels will be drawn.
 
-For example, if you're trying to draw a pixel-width horizontal line, the centres of pixels might lie exactly on the edges of your quad. Since positions are represented with floating point numbers, you will likely get one of the following results:
+For example, if you're trying to draw a pixel-width horizontal line, the centres of pixels might lie exactly on the edges of your quad. Since positions are represented with floating point numbers, you might get one of the following results:
 
 [[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/pixel_artifacts.png]]
 
