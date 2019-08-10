@@ -10,7 +10,7 @@ This is pretty self explanatory - draws a line between two points. You can speci
 
 Drawn using the `path()` family of methods.
 
-This draws lines between successive points of the path provided. You can specify the line thickness, as well as the join type.
+This draws lines between successive points of the path provided. You can specify the line thickness, the join type, and whether the path is open (whether the first and last points are connected).
 
 ## Polygons
 [[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/polygon.png]]
@@ -18,6 +18,8 @@ This draws lines between successive points of the path provided. You can specify
 Drawn using the `polygon()` family of methods.
 
 You can draw a regular polygon, specifying the number of sides, the scale along the x- and y- axes, the rotation after scaling, the line width, and the join type.
+
+You can also draw an arbitrary polygon by passing in a [Polygon object](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/math/Polygon.html).
 
 ## Circles and Ellipses
 [[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/ellipse.png]]
