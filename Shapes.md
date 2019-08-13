@@ -28,6 +28,13 @@ Drawn using the `circle()` and `ellipse()` families of methods.
 
 These are drawn by drawing a regular polygon with lots of sides so that it looks smooth. The number of sides required is estimated based on the size of the ellipse and its eccentricity. You can specify the half- width and height, the rotation and the line width. A circle is drawn as an ellipse with the same width and height.
 
+## Arcs
+[[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/arc.png]]
+
+Drawn using the `arc()` family of methods.
+
+These are drawn as circles are, but only the part of the circle that subtends the angle you provide. This starts as with `circle()` by drawing a many-sided polygon, but only the sides that fit completely within the arc are actually drawn, then an extra bit is added to the start and end to reach the exact angle provided. Because this is a little tricky, the only join options right now are pointy or none.
+
 ## Rectangles
 [[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/rectangle.png]]
 
