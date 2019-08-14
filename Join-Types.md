@@ -1,4 +1,4 @@
-When calling methods that drawing lines which share an endpoint, for example `path()` or `polygon()`, it's possible to bevel the ends of the line so that thick lines fit together nicely and do not have any gaps at the joints, and transparent lines do not draw over each other.
+When calling methods that draw multiple lines which share an endpoint, for example `path()` or `polygon()`, it's possible to bevel the ends of the line so that thick lines fit together nicely and do not have any gaps at the joints, and transparent lines do not draw over each other.
 
 Shape Drawer gives two options for this - "pointy" and "smooth" - as well no join type. These are illustrated below.
 
