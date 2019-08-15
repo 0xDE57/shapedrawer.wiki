@@ -1,22 +1,6 @@
 ## Importing Shape Drawer into your project
-To use shape drawer in your gradle project, add the following to your root build.gradle file:
- 
-```
-allprojects {
-	repositories {
-		...
-		maven { url 'https://jitpack.io' }
-	}
-}
-```
-And  in your core project add the dependency:
-```
-dependencies {
-        implementation 'space.earlygrey:shapedrawer:master-SNAPSHOT'
-}
-```
 
-See the [jitpack website](https://jitpack.io/#earlygrey/shapedrawer/-SNAPSHOT) for more info.
+See the [README](https://github.com/earlygrey/shapedrawer/blob/master/README.md) for up to date information.
 
 
 ## Usage
