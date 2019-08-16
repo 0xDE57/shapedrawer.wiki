@@ -9,7 +9,7 @@ The join type is specified using the enum JointType.
 
 This does not attempt any kind of joining, and uses `line()` to draw. You can see that for transparent lines, the lines draw over each other.
 
-This is the fastest way to connect lines, and is the default behaviour for thin lines when no join type is specified.
+This is the fastest way to connect lines, and is the default behaviour for thin lines or when no join type is specified.
 
 ### Pointy Join
 [[https://raw.githubusercontent.com/wiki/earlygrey/shapedrawer/images/pointy_join.png]]
